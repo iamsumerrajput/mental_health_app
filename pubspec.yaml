@@ -1,0 +1,38 @@
+name: mindful_track
+description: A mental health monitoring app
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # Firebase
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # Charts for progress screen
+  fl_chart: ^0.68.0
+
+  # Optional: nicer fonts
+  google_fonts: ^6.2.1
+
+  # (Later) Gemini / HTTP if needed
+  http: ^1.2.2
+
+  google_generative_ai: ^0.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+
